@@ -1,0 +1,5 @@
+{
+  "name": "ALEX",
+  "description": "Meet your friendly math mentor! Provide a lesson unit and its content, and it will create a custom quiz to help students master mathematics concepts.",
+  "requestFramePermissions": []
+}
